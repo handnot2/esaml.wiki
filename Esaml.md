@@ -1,0 +1,1 @@
+The default branch is set to `main`.
